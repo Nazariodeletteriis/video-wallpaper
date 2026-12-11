@@ -1,0 +1,7 @@
+HANDOFF.md
+HANDOFF-ARCHIVE.md
+proto/
+.claude/
+graphify-out/
+*.exe
+*.log
